@@ -16,11 +16,6 @@ Android, `android/app/src/main/AndroidManifest.xml`:
 iOS, `ios/Runner/Info.plist`:
     <key>io.flutter.embedded_views_preview</key><true/>
 
-## Add the course assets (not included)
-- `assets/models/`: mercury, venus, earth, mars, jupiter, saturn, uranus, neptune `.glb`
-- `assets/images/`: venus, mars, jupiter, saturn, uranus, neptune `.png`
-Lowercase names. Missing files show a placeholder or the flat image.
 
-## Check against the Details Sheet
-`lib/models/planet.dart`: Earth's text and figures are copied from the design.
-The other planets' text, taglines and figures are stand-ins.
+
+
